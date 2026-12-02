@@ -11,6 +11,11 @@ title_format = "yazi: {cwd}"
 [preview]
 tab_size = 4
 
+[opener]
+edit = [
+  { run = 'set -m; ${EDITOR:-vi} %s', desc = "$EDITOR", for = "unix", block = true },
+]
+
 [plugin]
 prepend_fetchers = [
   { url = "*",  run = "git", group = "git" },
