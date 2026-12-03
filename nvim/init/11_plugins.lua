@@ -39,7 +39,6 @@ require('mini.pairs').setup({
 require('mini.surround').setup({
   search_method = 'cover_or_nearest',
 })
-require('mini.comment').setup()
 require('mini.notify').setup()
 require('mini.pick').setup()
 require('mini.cmdline').setup()
@@ -91,3 +90,6 @@ require('precognition').setup({
   startVisible = false,
   showBlankVirtLine = false,
 })
+
+vim.cmd.packadd('nohlsearch')
+vim.cmd.packadd('nvim.undotree')

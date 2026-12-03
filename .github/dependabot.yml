@@ -8,6 +8,24 @@ updates:
     submodules:
       dependency-type: "production"
   open-pull-requests-limit: 10000
+  # bump submodules to latest commit, except nvim/
+  # neovim plugin ecosystem actually uses versions in sane way
+  # ref dependabot/dependabot-core#13052
+  ignore:
+  - dependency-name: "configs/*"
+    versions: ["> 0.0.0"]
+  - dependency-name: "env-wrappers/*"
+    versions: ["> 0.0.0"]
+  - dependency-name: "tmux/*"
+    versions: ["> 0.0.0"]
+  - dependency-name: "tools/*"
+    versions: ["> 0.0.0"]
+  - dependency-name: "vim/*"
+    versions: ["> 0.0.0"]
+  - dependency-name: "yazi/*"
+    versions: ["> 0.0.0"]
+  - dependency-name: "zsh/*"
+    versions: ["> 0.0.0"]
 - package-ecosystem: "github-actions"
   directory: "/"
   schedule:
