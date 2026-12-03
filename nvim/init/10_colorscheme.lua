@@ -7,6 +7,15 @@ require('solarized').setup({
       SpellCap = { sp = colors.violet, undercurl = true },
       SpellLocal = { sp = colors.yellow, undercurl = true },
       SpellRare = { sp = colors.cyan, undercurl = true },
+      -- undercurl the diagnostics, keep the text colour
+      DiagnosticUnderlineError = { fg = 'NONE', underline = false, sp = colors.diag_error, undercurl = true },
+      DiagnosticUnderlineWarn = { fg = 'NONE', underline = false, sp = colors.diag_warning, undercurl = true },
+      DiagnosticUnderlineInfo = { fg = 'NONE', underline = false, sp = colors.diag_info, undercurl = true },
+      DiagnosticUnderlineHint = { fg = 'NONE', underline = false, sp = colors.diag_hint, undercurl = true },
+      DiagnosticUnderlineOk = { fg = 'NONE', underline = false, sp = colors.diag_ok, undercurl = true },
+      -- theme leaves these at nvim's default colours
+      DiagnosticDeprecated = { sp = colors.base01 },
+      OkMsg = { fg = colors.diag_ok },
       -- better mini.diff readability
       MiniDiffOverAdd = { fg = colors.git_add },
       MiniDiffOverChange = { fg = helper.blend(colors.git_modify, colors.git_delete, 0.5) },

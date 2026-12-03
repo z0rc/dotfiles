@@ -1,3 +1,4 @@
+vim.wo.statuscolumn = ''
 vim.bo.bufhidden = 'unload'
 vim.wo.sidescrolloff = 0
 

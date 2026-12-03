@@ -53,6 +53,7 @@ MiniMisc.setup_auto_root()
 MiniMisc.setup_restore_cursor()
 require('mini.icons').setup()
 MiniIcons.mock_nvim_web_devicons()
+require('mini.statuscolumn').setup()
 require('mini.map').setup({
   integrations = {
     require('mini.map').gen_integration.builtin_search(),
@@ -70,6 +71,8 @@ require('treesitter-modules').setup({
   -- treesitter indentation is worse than built-in for these
   indent = { enable = true, disable = { 'bash', 'yaml' } },
 })
+-- below mini.map's window (zindex 10)
+require('treesitter-context').setup({ zindex = 5 })
 
 require('reticle').setup()
 require('git-rebase-auto-diff').setup()

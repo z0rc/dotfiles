@@ -124,10 +124,10 @@
 	url = https://github.com/OXY2DEV/markview.nvim.git
 [submodule "nvim/plugins/mason"]
 	path = nvim/plugins/mason
-	url = https://github.com/williamboman/mason.nvim.git
+	url = https://github.com/mason-org/mason.nvim.git
 [submodule "nvim/plugins/mason-lspconfig"]
 	path = nvim/plugins/mason-lspconfig
-	url = https://github.com/williamboman/mason-lspconfig.nvim.git
+	url = https://github.com/mason-org/mason-lspconfig.nvim.git
 [submodule "nvim/plugins/mini"]
 	path = nvim/plugins/mini
 	url = https://github.com/nvim-mini/mini.nvim.git
@@ -140,6 +140,9 @@
 [submodule "nvim/plugins/nvim-treesitter"]
 	path = nvim/plugins/nvim-treesitter
 	url = https://github.com/nvim-treesitter/nvim-treesitter.git
+[submodule "nvim/plugins/nvim-treesitter-context"]
+	path = nvim/plugins/nvim-treesitter-context
+	url = https://github.com/nvim-treesitter/nvim-treesitter-context.git
 [submodule "nvim/plugins/nvim-treesitter-textobjects"]
 	path = nvim/plugins/nvim-treesitter-textobjects
 	url = https://github.com/nvim-treesitter/nvim-treesitter-textobjects.git
