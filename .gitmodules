@@ -104,9 +104,6 @@
 [submodule "nvim/plugins/codecompanion-spinner"]
 	path = nvim/plugins/codecompanion-spinner
 	url = https://github.com/franco-ruggeri/codecompanion-spinner.nvim.git
-[submodule "nvim/plugins/committia"]
-	path = nvim/plugins/committia
-	url = https://github.com/rhysd/committia.vim.git
 [submodule "nvim/plugins/conform"]
 	path = nvim/plugins/conform
 	url = https://github.com/stevearc/conform.nvim.git

@@ -1,6 +1,8 @@
 [include]
 	path = local/user
 	path = local/stuff
+[commit]
+	verbose = true
 [pull]
 	rebase = true
 [push]
