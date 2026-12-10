@@ -12,7 +12,7 @@ if (( EUID != 0 )) && [[ -d $HOME/.ssh ]]; then
         $SSH_AUTH_SOCK(#qN=)
     )
     if (( $#ssh_socks )); then
-        zf_ln -sfn $ssh_socks[1] $HOME/.ssh/ssh_auth_sock
+        zf_ln -sfn $ssh_socks[1] $HOME/.ssh/ssh_auth_sock 2>/dev/null
     fi
     [[ -S $HOME/.ssh/ssh_auth_sock ]] && export SSH_AUTH_SOCK=$HOME/.ssh/ssh_auth_sock
     unset ssh_socks
