@@ -6,7 +6,6 @@ linemode = "size"
 show_hidden = true
 show_symlink = true
 scrolloff = 4
-title_format = "yazi: {cwd}"
 
 [preview]
 tab_size = 4
