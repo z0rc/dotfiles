@@ -22,7 +22,7 @@ with [zero home presence](#zero-home-presence).
 ## Features
 
 * Extensive Zsh [configuration](zsh/rc.d) and [plugins](zsh/plugins), including:
-  * [powerlevel10k](https://github.com/romkatv/powerlevel10k) prompt
+  * [powerlevel10k](https://github.com/romkatv/powerlevel10k) prompt with [git backend](https://github.com/z0rc/powerlevel10k-git-backend)
   * [additional completions](https://github.com/zsh-users/zsh-completions)
   * [async autosuggestions plugin](https://github.com/zsh-users/zsh-autosuggestions)
   * [syntax highlighting plugin](https://github.com/zsh-users/zsh-syntax-highlighting)

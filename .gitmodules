@@ -464,6 +464,9 @@
 [submodule "zsh/plugins/powerlevel10k"]
 	path = zsh/plugins/powerlevel10k
 	url = https://github.com/romkatv/powerlevel10k.git
+[submodule "zsh/plugins/powerlevel10k-git-backend"]
+	path = zsh/plugins/powerlevel10k-git-backend
+	url = https://github.com/z0rc/powerlevel10k-git-backend.git
 [submodule "zsh/plugins/syntax-highlighting"]
 	path = zsh/plugins/syntax-highlighting
 	url = https://github.com/zsh-users/zsh-syntax-highlighting.git

@@ -181,11 +181,6 @@ print "Linking env-wrappers' plugins..."
     zf_ln -sfn $SCRIPT_DIR/env-wrappers/rbenv/default-gems $XDG_DATA_HOME/rbenv/default-gems
 print "  ...done"
 
-# Trigger zsh run with powerlevel10k prompt to download gitstatusd
-print "Downloading gitstatusd for powerlevel10k..."
-zsh -is <<< '' &> /dev/null
-print "  ...done"
-
 # Install task to pull updates every midnight
 print "Installing periodic update task..."
 if (( ${+commands[systemctl]} )); then

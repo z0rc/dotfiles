@@ -1,3 +1,6 @@
+# Use git instead of gitstatusd for git status; must be sourced before powerlevel10k
+source $ZDOTDIR/plugins/powerlevel10k-git-backend/powerlevel10k-git-backend.plugin.zsh
+
 # Enable powerlevel10k prompt
 source $ZDOTDIR/plugins/powerlevel10k/powerlevel10k.zsh-theme
 
